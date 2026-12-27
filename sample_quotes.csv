@@ -1,0 +1,5 @@
+supplier,product,currency,unit_price,quantity,unit_weight_kg,length_cm,width_cm,height_cm,incoterm
+Factory A,Hotel amenity kit,CNY,8.50,20000,0.18,22,16,12,EXW
+Factory B,Hotel amenity kit,CNY,9.10,20000,0.16,20,15,11,FOB
+Factory C,Hotel amenity kit,USD,1.72,20000,0.17,21,16,12,CIF
+Factory D,Hotel amenity kit,CNY,8.20,20000,0.20,24,18,14,EXW
